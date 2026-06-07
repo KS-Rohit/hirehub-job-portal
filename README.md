@@ -1,5 +1,5 @@
 # 🚀 HireHub — Smart Job Portal
-### Final Year Project | Node.js Full-Stack Web Application
+###  Node.js Full-Stack Web Application
 
 ---
 
